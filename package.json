@@ -1,0 +1,9 @@
+{
+  "name": "barbar-site",
+  "private": true,
+  "description": "Barbar member hub: static site served by GitHub Pages. No build step.",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "preview": "python3 -m http.server 8080"
+  }
+}
