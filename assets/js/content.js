@@ -59,7 +59,7 @@ window.BARBAR_CONTENT = {
     // notes. Icon: the Simple Voice Chat mod icon, from the mod's GitHub repo.
     voiceChatMod: "Simple Voice Chat",
     voiceChatIcon: "/assets/img/simple-voice-chat.png",
-    voiceChatNote: "Not required to use, but Barbar Companion (or Barbar Setup) downloads it automatically.",
+    voiceChatNote: "Not required to use, but Barbar Companion downloads it automatically.",
     voiceChatHelp: "Not sure how it works? Just ask around. Other players will be happy to help.",
   },
 
@@ -79,7 +79,7 @@ window.BARBAR_CONTENT = {
   setup: {
     companion: {
       // Name of the download on the Setup page.
-      name: "Barbar Setup",
+      name: "Barbar Companion",
       // true = label the download as a beta on the Setup page.
       beta: false,
       // One entry per supported Minecraft version (newest first). The Setup
@@ -92,12 +92,12 @@ window.BARBAR_CONTENT = {
       // Leave the list empty ([]) for "coming soon". `npm run check` rejects
       // any url that isn't a GitHub release asset URL.
       //
-      // Publishing a newer Setup: cut a GitHub release of the new jars (keeping
+      // Publishing a newer Companion: cut a GitHub release of the new jars (keeping
       // these asset filenames) and update each url's tag here.
       versions: [
-        { minecraft: "26.3", url: "https://github.com/exoflex6/barbar-data/releases/download/setup-1.1.7/barbar-setup-26.3.jar" },
-        { minecraft: "26.2", url: "https://github.com/exoflex6/barbar-data/releases/download/setup-1.1.7/barbar-setup-26.2.jar" },
-        { minecraft: "1.21.11", url: "https://github.com/exoflex6/barbar-data/releases/download/setup-1.1.7/barbar-setup-1.21.11.jar" },
+        { minecraft: "26.3", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-0.10.0/barbar-companion-0.10.0-test.jar" },
+        { minecraft: "26.2", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-0.10.0/barbar-companion-mc26.2-0.10.0-test.jar" },
+        { minecraft: "1.21.11", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-0.10.0/barbar-companion-mc1.21.11-0.10.0-test.jar" },
       ],
       // Shown under the picker, in the player's own words.
       otherVersionsNote: "Want a different Minecraft version? Ask the owner and it might be added to this list.",

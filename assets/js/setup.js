@@ -11,7 +11,7 @@
   "use strict";
   var B = window.Barbar, esc = B.esc;
   var CO = (B.content.setup && B.content.setup.companion) || {};
-  var name = B.isSet(CO.name) ? CO.name : "Barbar Setup";
+  var name = B.isSet(CO.name) ? CO.name : "Barbar Companion";
   var GH_ASSET = /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/releases\/(?:latest\/download|download\/[^/?#]+)\/[^/?#]+\.jar$/i;
 
   // Supported versions: each { minecraft, url } whose url is a GitHub release asset.
