@@ -95,9 +95,9 @@ window.BARBAR_CONTENT = {
       // Publishing a newer Companion: cut a GitHub release of the new jars (keeping
       // these asset filenames) and update each url's tag here.
       versions: [
-        { minecraft: "26.3", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-0.10.0/barbar-companion-0.10.0-test.jar" },
-        { minecraft: "26.2", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-0.10.0/barbar-companion-mc26.2-0.10.0-test.jar" },
-        { minecraft: "1.21.11", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-0.10.0/barbar-companion-mc1.21.11-0.10.0-test.jar" },
+        { minecraft: "26.3", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-0.10.1/barbar-companion-26.3-0.10.1.jar" },
+        { minecraft: "26.2", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-0.10.1/barbar-companion-26.2-0.10.1.jar" },
+        { minecraft: "1.21.11", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-0.10.1/barbar-companion-1.21.11-0.10.1.jar" },
       ],
       // Shown under the picker, in the player's own words.
       otherVersionsNote: "Want a different Minecraft version? Ask the owner and it might be added to this list.",
