@@ -336,7 +336,7 @@ window.BARBAR_CONTENT = {
       {
         id: "in-combat",
         title: "While you're in combat",
-        text: "After you hit or are hit by another player, you're in combat for 15 seconds. While in combat you can't use Riptide tridents, glide with an elytra (you drop out of a glide when combat starts), or open ender chests or shulker boxes, and each wind charge you throw puts wind charges on a 3-second cooldown. You also can't get any debuff while in combat, from players, mobs or anything else, and debuffs you already had are removed.",
+        text: "After you hit or are hit by another player, you're in combat for 15 seconds. While in combat you can't use Riptide tridents, glide with an elytra (you drop out of a glide when combat starts), or open any container except chests and trapped chests (copper chests count as chests): no ender chests, shulker boxes, barrels, furnaces, hoppers, dispensers, brewing stands, chest minecarts, chest boats or pack animals' chests. Each wind charge you throw puts wind charges on a 3-second cooldown. You also can't get any debuff while in combat, from players, mobs or anything else, and debuffs you already had are removed.",
       },
       {
         id: "tnt-minecarts",
@@ -538,6 +538,12 @@ window.BARBAR_CONTENT = {
    * --------------------------------------------------------------------- */
   // Server changes shown on Home (newest first). Each: date (YYYY-MM-DD), title, text, optional link { label, url }.
   changes: [
+    {
+      date: "2026-12-19",
+      title: "Only chests open in combat",
+      text: "While you're in combat, the only containers you can open are chests and trapped chests (copper chests count). Barrels, furnaces, hoppers, ender chests, shulker boxes, chest minecarts, chest boats and the like stay shut until combat ends.",
+      link: { label: "Combat rules", url: "/rules/#banned-in-combat" },
+    },
     {
       date: "2026-12-19",
       title: "Weapon rules, all in one place",
