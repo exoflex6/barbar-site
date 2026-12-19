@@ -92,12 +92,12 @@ window.BARBAR_CONTENT = {
       // Leave the list empty ([]) for "coming soon". `npm run check` rejects
       // any url that isn't a GitHub release asset URL.
       //
-      // Publishing a newer Companion: cut a GitHub release of the new jars (keeping
-      // these asset filenames) and update each url's tag here.
+      // Permanent per-Minecraft links. The production release publisher refreshes
+      // these aliases automatically; do not change these URLs for each release.
       versions: [
-        { minecraft: "26.3", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-0.10.1/barbar-companion-26.3-0.10.1.jar" },
-        { minecraft: "26.2", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-0.10.1/barbar-companion-26.2-0.10.1.jar" },
-        { minecraft: "1.21.11", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-0.10.1/barbar-companion-1.21.11-0.10.1.jar" },
+        { minecraft: "26.3", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-latest/barbar-companion-26.3.jar" },
+        { minecraft: "26.2", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-latest/barbar-companion-26.2.jar" },
+        { minecraft: "1.21.11", url: "https://github.com/exoflex6/barbar-data/releases/download/companion-latest/barbar-companion-1.21.11.jar" },
       ],
       // Shown under the picker, in the player's own words.
       otherVersionsNote: "Want a different Minecraft version? Ask the owner and it might be added to this list.",
