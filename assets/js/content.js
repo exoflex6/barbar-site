@@ -286,13 +286,13 @@ window.BARBAR_CONTENT = {
       {
         id: "netherite",
         title: "Netherite",
-        text: "Most netherite gear isn't on Barbar. The recipes for netherite armor, swords and axes are blocked, so you can't make them. You can still make:",
+        text: "Most netherite gear isn't on Barbar. Netherite armor, swords and axes can't be crafted or upgraded at a smithing table, can't be used or worn, and any you have are removed. You can still make:",
         except: ["Netherite pickaxes", "Netherite shovels", "Netherite hoes", "Netherite bows", "Netherite crossbows", "Netherite armor trims"],
       },
       {
         id: "spear-enchantments",
         title: "Spears",
-        text: "Lunge is removed from the game: it's not in any loot, villager trades or the enchanting table, it can't be put on a spear, and it's taken off any item that has it. Sharpness can't be put on spears, and it's taken off any spear that has it. A spear hit, whether a jab or a charge, can do at most 15 damage (7.5 hearts).",
+        text: "Spears can't be crafted on Barbar. Lunge is removed from the game: it's not in any loot, villager trades or the enchanting table, it can't be put on a spear, and it's taken off any item that has it. Sharpness can't be put on spears, and it's taken off any spear that has it. A spear hit, whether a jab or a charge, can do at most 15 damage (7.5 hearts).",
       },
       {
         id: "maces",
@@ -349,9 +349,14 @@ window.BARBAR_CONTENT = {
         text: "Weakness and Slowness don't affect players on Barbar, whatever the source: potions, tipped arrows, mobs or anything else. They still work on mobs.",
       },
       {
+        id: "explosive-pvp",
+        title: "Crystal, anchor and bed PvP",
+        text: "End crystals, respawn anchors and beds can't hurt other players: their explosions only hurt whoever set them off. Respawn anchors and beds that blow up in the Nether or the End don't break any blocks.",
+      },
+      {
         id: "harming-arrows",
         title: "Tipped arrows of Harming",
-        text: "Tipped arrows of Harming (including Harming II) can't be crafted, shot from a bow or crossbow, fired from a dispenser or picked up. Any you have are removed from your inventory.",
+        text: "Tipped arrows of Harming (including Harming II) can't be crafted, shot from a bow or crossbow, fired from a dispenser or picked up. Any you have are removed from your inventory. Any other tipped arrow does no damage and gives no effect when it hits a player.",
       },
     ],
 
@@ -533,6 +538,18 @@ window.BARBAR_CONTENT = {
    * --------------------------------------------------------------------- */
   // Server changes shown on Home (newest first). Each: date (YYYY-MM-DD), title, text, optional link { label, url }.
   changes: [
+    {
+      date: "2026-12-19",
+      title: "Weapon rules, all in one place",
+      text: "The Removed list now covers every weapon limit: spears can't be crafted, netherite swords, axes and armor are removed, tipped arrows don't hurt players, and end crystals, respawn anchors and beds can't hurt other players.",
+      link: { label: "Removed from Barbar", url: "/rules/#banned" },
+    },
+    {
+      date: "2026-12-19",
+      title: "Barbar Companion 0.10.8",
+      text: "Update the mod to join: it updates itself when you start the game. Replay recordings on Barbar keep their label, the rules show once the server unlocks, rule changes take effect at the next restart, and staff can announce a server restart with a countdown.",
+      link: { label: "Setup", url: "/setup/" },
+    },
     {
       date: "2026-12-19",
       title: "Bow and crossbow range by tier",
