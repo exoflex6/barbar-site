@@ -1030,3 +1030,18 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .change h3 { margin: .1rem 0 .3rem; }
 .change p { margin: 0 0 .3rem; }
 .change-date { font-family: var(--font-pixel); color: var(--muted); font-size: .9rem; }
+
+/* Compact navigation keeps the page tabs and Discord together while reading. */
+.site-header { position: sticky; top: 0; z-index: 100; }
+.site-header.is-scrolled .brand { display: none; }
+.site-header.is-scrolled .header-inner { justify-content: center; padding-block: .4rem; }
+.site-header.is-scrolled .site-nav { margin: 0; }
+.site-header.is-scrolled .site-nav ul { justify-content: center; }
+main [id] { scroll-margin-top: 7rem; }
+@media (max-width: 640px) {
+  .has-menu.site-header.is-scrolled .header-inner { flex-wrap: nowrap; }
+  .has-menu.site-header.is-scrolled .menu-btn { display: none; }
+  .has-menu.site-header.is-scrolled .site-nav { display: block; order: 1; flex: 1; min-width: 0; width: auto; overflow-x: auto; }
+  .has-menu.site-header.is-scrolled .site-nav ul { display: flex; flex-wrap: nowrap; white-space: nowrap; justify-content: flex-start; }
+  .site-header.is-scrolled .header-discord { order: 2; }
+}

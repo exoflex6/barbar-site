@@ -368,6 +368,16 @@
     downloadIcs: downloadIcs, discordLogo: DISCORD_LOGO, discordUrl: discordUrl, focusHashTarget: focusHashTarget, fmtDay: fmtDay
   };
 
+  function compactHeader() {
+    var header = document.querySelector(".site-header");
+    if (!header) return;
+    if (window.scrollY > 120) header.classList.add("is-scrolled");
+    else if (window.scrollY < 40) header.classList.remove("is-scrolled");
+  }
+  window.addEventListener("scroll", compactHeader, { passive: true });
+  window.addEventListener("pageshow", compactHeader);
+  compactHeader();
+
   // Same-page hash changes (in-page links, or a URL opened while already on the page).
   window.addEventListener("hashchange", focusHashTarget);
 
