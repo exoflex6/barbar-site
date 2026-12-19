@@ -297,7 +297,16 @@ window.BARBAR_CONTENT = {
       {
         id: "maces",
         title: "Maces",
-        text: "Maces have debuffs on Barbar. Breach is removed from the game: it's not in any loot, villager trades or the enchanting table, it can't be put on a mace, and it's taken off any item that has it. A mace hit can do at most 15 damage (7.5 hearts), however far you fall.",
+        text: "Maces are limited on Barbar:",
+        except: [
+          "Only 3 maces can exist on the server at once. When one is destroyed (it breaks, or burns, falls into the void or despawns as a dropped item), another can be made.",
+          "Crafting a mace starts the Mace Ritual: the ingredients are used up, everyone on the server is told where it is, and the mace appears there 5 minutes later. Only one ritual can happen at a time, and crafters can't make maces.",
+          "When the ritual's mace is first picked up, everyone within 50 blocks (including whoever picks it up) can't craft a mace for 36 hours.",
+          "After a mace hit, the mace has a 5-second cooldown.",
+          "A mace hit can do at most 15 damage (7.5 hearts), however far you fall.",
+          "Density goes up to III, not V.",
+          "Breach is removed from the game: it's not in any loot, villager trades or the enchanting table, it can't be put on a mace, and it's taken off any item that has it.",
+        ],
       },
       {
         id: "arrow-railguns",
@@ -312,7 +321,7 @@ window.BARBAR_CONTENT = {
       {
         id: "in-combat",
         title: "While you're in combat",
-        text: "After you hit or are hit by another player, you're in combat for 15 seconds. While in combat you can't use Riptide tridents, glide with an elytra (you drop out of a glide when combat starts), or open ender chests or shulker boxes. You also can't get any debuff while in combat, from players, mobs or anything else, and debuffs you already had are removed.",
+        text: "After you hit or are hit by another player, you're in combat for 15 seconds. While in combat you can't use Riptide tridents, glide with an elytra (you drop out of a glide when combat starts), or open ender chests or shulker boxes, and each wind charge you throw puts wind charges on a 3-second cooldown. You also can't get any debuff while in combat, from players, mobs or anything else, and debuffs you already had are removed.",
       },
       {
         id: "tnt-minecarts",
