@@ -1022,3 +1022,11 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .guide-list { margin: .4rem 0 0; padding-left: 1.2rem; display: grid; gap: .35rem; }
 .guide-card .btn-row { margin-top: 1rem; }
 .guide-card { scroll-margin-top: 1rem; }
+
+/* Server changes (Home) */
+.change-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+.change { border-bottom: 2px solid var(--stone-lo); padding-bottom: .9rem; }
+.change:last-child { border-bottom: 0; padding-bottom: 0; }
+.change h3 { margin: .1rem 0 .3rem; }
+.change p { margin: 0 0 .3rem; }
+.change-date { font-family: var(--font-pixel); color: var(--muted); font-size: .9rem; }

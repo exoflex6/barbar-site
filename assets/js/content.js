@@ -309,6 +309,21 @@ window.BARBAR_CONTENT = {
         ],
       },
       {
+        id: "back",
+        title: "/back",
+        text: "/back doesn't exist on Barbar, so you can't teleport back to where you died or teleported from. You're still told your death coordinates.",
+      },
+      {
+        id: "smelters-pickaxe",
+        title: "Smelter's Pickaxe",
+        text: "The Smelter's Pickaxe can't be crafted on Barbar, and ores don't smelt when you mine them.",
+      },
+      {
+        id: "grave-quick-loot",
+        title: "Grave quick-loot",
+        text: "Sneak + right-clicking a grave doesn't take everything at once. Right-click it to open it and take your items.",
+      },
+      {
         id: "arrow-railguns",
         title: "Arrow railguns",
         text: "Explosions can't speed up arrows, so TNT arrow cannons don't work. An arrow hit also does at most 24 damage (12 hearts), about the hardest hit a fully drawn Power V bow can do.",
@@ -516,6 +531,34 @@ window.BARBAR_CONTENT = {
    *   { title: "...", url: "https://...", description: "..." (optional) }
    *   The Discord invite is the one used by the Barbar Companion mod.
    * --------------------------------------------------------------------- */
+  // Server changes shown on Home (newest first). Each: date (YYYY-MM-DD), title, text, optional link { label, url }.
+  changes: [
+    {
+      date: "2026-12-19",
+      title: "Bow and crossbow range by tier",
+      text: "Better tiers now shoot arrows faster, so they fly further and drop less. Iron is the normal distance; Wooden and Gold shoot shorter, Diamond and Netherite further. Damage is the same on every tier.",
+      link: { label: "Ranges for each tier", url: "/resources/#bows" },
+    },
+    {
+      date: "2026-12-19",
+      title: "Maces are back, with limits",
+      text: "Only 3 maces can exist at once. Crafting one starts a 5-minute Mace Ritual that the whole server is told about, and whoever is within 50 blocks when the mace is first picked up can't craft one for 36 hours.",
+      link: { label: "All mace limits", url: "/rules/#banned-maces" },
+    },
+    {
+      date: "2026-12-19",
+      title: "Wind charges in combat",
+      text: "While you're in combat, each wind charge you throw puts wind charges on a 3-second cooldown.",
+      link: { label: "Combat rules", url: "/rules/#banned-in-combat" },
+    },
+    {
+      date: "2026-12-19",
+      title: "Removed: /back, the Smelter's Pickaxe and grave quick-loot",
+      text: "/back no longer exists, the Smelter's Pickaxe can't be crafted, and sneak + right-clicking a grave no longer takes everything at once: open the grave and take your items.",
+      link: { label: "Removed from Barbar", url: "/rules/#banned" },
+    },
+  ],
+
   resources: {
     links: [
       {

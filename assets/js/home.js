@@ -149,4 +149,20 @@
     }
   }
   render();
+
+  /* ---- Server changes ---- */
+  (function () {
+    var list = Array.isArray(C.changes) ? C.changes.filter(function (c) { return c && B.isSet(c.title); }) : [];
+    if (!list.length) return;
+    var fmt = function (key) {
+      var d = B.keyToDate(key);
+      return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+    };
+    document.getElementById("changes").innerHTML = list.map(function (c) {
+      return '<li class="change"><p class="change-date">' + esc(fmt(c.date)) + "</p><h3>" + esc(c.title) + "</h3>" +
+        (B.isSet(c.text) ? "<p>" + esc(c.text) + "</p>" : "") +
+        (c.link && c.link.url ? '<p><a href="' + esc(c.link.url) + '">' + esc(c.link.label || "More") + "</a></p>" : "") + "</li>";
+    }).join("");
+    document.getElementById("changes-panel").hidden = false;
+  })();
 })();
