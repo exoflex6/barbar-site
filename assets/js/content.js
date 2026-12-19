@@ -536,8 +536,14 @@ window.BARBAR_CONTENT = {
    *   { title: "...", url: "https://...", description: "..." (optional) }
    *   The Discord invite is the one used by the Barbar Companion mod.
    * --------------------------------------------------------------------- */
-  // Server changes shown on Home (newest first). Each: date (YYYY-MM-DD), title, text, optional link { label, url }.
+  // Server changes: latest three on Home, full history on Changelog (newest first). Each: date (YYYY-MM-DD), title, text, optional link { label, url }.
   changes: [
+    {
+      date: "2026-12-19",
+      title: "Companion checks for updates before joining",
+      text: "Barbar Companion 0.10.9 checks for updates again when you join, even if Minecraft has been open for a while. If an update is needed, it opens the updater instead of only rejecting the connection. Let it download, close Minecraft, then launch again to finish.",
+      link: { label: "Companion setup", url: "/setup/" },
+    },
     {
       date: "2026-12-19",
       title: "Only chests open in combat",
