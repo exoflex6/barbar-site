@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "rules": {
+    "version": "1.7.0-website",
+    "url": "https://hub.student.equipment/rules/",
+    "items": [
+      {
+        "title": "No hacks",
+        "details": "No hacks, including movement, combat, block, item and render hacks, ESP and X-ray."
+      },
+      {
+        "title": "No exploits, dupe glitches or illegal items",
+        "details": "Don't use exploits or duplication glitches, and don't obtain or use illegal items such as bedrock.",
+        "allowed": "TNT, sand, carpet, rail and tripwire (string) dupers are explicitly allowed."
+      },
+      {
+        "title": "No seed cracking",
+        "details": "Don't crack or otherwise obtain the world seed, whether by using mods, clients, other software or any other method."
+      },
+      {
+        "title": "No spawn killing",
+        "details": "Don't kill a player at their spawn point immediately after they respawn."
+      },
+      {
+        "title": "No griefing player bases or builds",
+        "details": "Griefing means destroying another player's creations (with TNT, tools, mobs or any other means) randomly or outside of immediate self-defense or retaliation. It also includes random block placement and killing their mobs."
+      },
+      {
+        "title": "Minimal swearing, no slurs",
+        "details": "Keep swearing to a minimum. Slurs are never allowed."
+      },
+      {
+        "title": "No inappropriate or political content",
+        "details": "No inappropriate or political structures, images or other content."
+      },
+      {
+        "title": "No videos on social media",
+        "details": "Making videos or other recordings of the server and uploading them to social media, such as YouTube, is not allowed."
+      },
+      {
+        "title": "No spare armor sets in fights",
+        "details": "During a fight, don't carry extra sets of armor in your inventory to swap in. Wear one set and carry no spare armor pieces until the fight is over."
+      },
+      {
+        "title": "No escaping fights with Riptide, elytra or spear lunges",
+        "details": "Once you're in a fight, don't use a Riptide trident, an elytra or a spear's Lunge to escape it, even after the 15-second combat timer ends. You can still use them as part of the fight, such as to close in, get high ground, set up a mace hit, reach a trap or briefly make distance, but not to stay away for an extended time."
+      },
+      {
+        "title": "No loopholes",
+        "details": "These rules are general on purpose. Looking for loopholes, or doing something equivalent to a listed offense that isn't spelled out here, is also prohibited."
+      }
+    ]
+  },
+  "intros": [
+    {
+      "id": "soulhunt",
+      "title": "Soulhunt",
+      "start": "2026-12-24T00:00:00-08:00",
+      "end": "2026-12-29T12:00:00-08:00",
+      "lines": [
+        "A multi-day hunt for souls. Here's how it works:",
+        "Everyone starts with 1 soul.",
+        "Kill another player and you take one of their souls. Dying any other way costs you nothing.",
+        "A player with no souls has nothing to take: killing them gets you nothing.",
+        "However many souls you carry, a death only costs you one.",
+        "Logging out or falling to your death right after a player hits you still counts as their kill.",
+        "The top 3 with the most souls win prizes, and 4th and 5th get a mention. A tie goes to whoever reached that number of souls first.",
+        "Check your souls any time with /souls. Ends Dec 29 at 12:00 PM PST."
+      ]
+    }
+  ]
+}

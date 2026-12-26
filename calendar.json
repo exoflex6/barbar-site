@@ -1,0 +1,121 @@
+{
+  "version": 2,
+  "title": "Barbar Events",
+  "startDate": "2026-12-20",
+  "endDate": "2027-01-09",
+  "timeZone": "America/Los_Angeles",
+  "days": [
+    {
+      "date": "2026-12-20",
+      "events": [
+        {
+          "title": "Server Start",
+          "time": "14:30",
+          "description": "Barbar begins. See you on the server!",
+          "color": "#8FD14F",
+          "special": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "events": [
+        {
+          "title": "Nether Opens",
+          "time": "14:00",
+          "color": "#FF6B5E",
+          "special": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "events": [
+        {
+          "title": "Soulhunt",
+          "time": "00:00",
+          "color": "#3FC5D6",
+          "special": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "events": [
+        {
+          "title": "Hunger Games",
+          "time": "16:00",
+          "color": "#F0A35E",
+          "special": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "events": [
+        {
+          "title": "Item Rush",
+          "time": "16:00",
+          "color": "#2F9E57",
+          "special": true
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "events": [
+        {
+          "title": "End Fight",
+          "time": "16:00",
+          "color": "#C9A8FF",
+          "special": true
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "events": [
+        {
+          "title": "Hunger Games",
+          "time": "16:00",
+          "color": "#F0A35E",
+          "special": true
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "events": [
+        {
+          "title": "Item Rush",
+          "time": "16:00",
+          "color": "#2F9E57",
+          "special": true
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "events": [
+        {
+          "title": "Wither Fight",
+          "time": "16:00",
+          "color": "#B3B8C3",
+          "special": true
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "events": [
+        {
+          "title": "Border Fall",
+          "time": "12:00",
+          "description": "The finale of Barbar - Act I. 12:00–3:00 PM PT.",
+          "color": "#F8D64A",
+          "special": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+WEBVTT
+
+00:00:10.500 --> 00:00:14.500
+On the Barbar website, open the Setup page.
+
+00:00:14.500 --> 00:00:18.500
+Under Install Fabric, click fabricmc.net.
+
+00:00:18.500 --> 00:00:22.500
+Click Download for Windows.
+
+00:00:22.500 --> 00:00:26.500
+If the Minecraft Launcher is open, close it first.
+
+00:00:26.500 --> 00:00:30.500
+Open your Downloads folder and double-click fabric-installer.
+
+00:00:30.500 --> 00:00:34.000
+Fabric picks the newest Minecraft. Open the Minecraft Version list.
+
+00:00:34.000 --> 00:00:37.500
+Choose 26.3.
+
+00:00:37.500 --> 00:00:41.000
+Leave everything else alone and click Install.
+
+00:00:41.000 --> 00:00:46.000
+Fabric is installed. Click the blue word mods to open your mods folder.
+
+00:00:46.000 --> 00:00:49.500
+This is your mods folder. Leave it open for later.
+
+00:00:49.500 --> 00:00:54.500
+Go back to the Setup page, choose Minecraft 26.3 and download Barbar Companion.
+
+00:00:54.500 --> 00:00:58.000
+Under Get the mods, click Fabric API.
+
+00:00:58.000 --> 00:01:01.500
+Click Download.
+
+00:01:01.500 --> 00:01:04.500
+Open Select game version.
+
+00:01:04.500 --> 00:01:07.500
+Choose 26.3.
+
+00:01:07.500 --> 00:01:11.000
+Click the lower Download button, not “Install with Modrinth App”.
+
+00:01:11.000 --> 00:01:16.000
+In Downloads, click one mod, then hold Ctrl and click the other.
+
+00:01:16.000 --> 00:01:20.000
+Drag both into the mods folder you left open.
+
+00:01:20.000 --> 00:01:23.500
+Both files should now be in mods.
+
+00:01:23.500 --> 00:01:28.000
+Open the Minecraft Launcher. Next to Play, it should say fabric-loader-26.3.
+
+00:01:28.000 --> 00:01:31.500
+If it doesn’t, open the list and choose it.
+
+00:01:31.500 --> 00:01:34.000
+Click Play.
+
+00:01:34.000 --> 00:01:39.500
+This notice is normal when you use mods. Tick the box so it won’t show again.
+
+00:01:39.500 --> 00:01:42.500
+Then click Play.
+
+00:01:42.500 --> 00:01:46.500
+The first launch downloads Minecraft, so it can take a few minutes.
+
+00:01:46.500 --> 00:01:52.000
+Barbar Companion adds Voice Chat and Replay Mod for you. Click Close Minecraft to finish.
+
+00:01:52.000 --> 00:01:55.500
+Back in the launcher, click Play again.
+
+00:01:55.500 --> 00:01:59.500
+Wait about 10 seconds while your game is checked.
+
+00:01:59.500 --> 00:02:03.500
+If Windows asks about the firewall, click Allow.
+
+00:02:03.500 --> 00:02:08.500
+You’re done! Click Barbar to join. Green means the server is online.
+
+00:02:11.000 --> 00:02:15.000
+On the Barbar website, open the Setup page.
+
+00:02:15.000 --> 00:02:19.500
+On a Mac, Fabric needs Java. If you already have it, skip this part.
+
+00:02:19.500 --> 00:02:24.000
+On java.com, click Download Java for macOS.
+
+00:02:24.000 --> 00:02:28.000
+On an older Intel Mac, use the x86_64 link instead.
+
+00:02:28.000 --> 00:02:33.000
+Open the file you downloaded, then double-click Java 8 Update.
+
+00:02:33.000 --> 00:02:38.000
+Click Install, then type your Mac password if it asks.
+
+00:02:38.000 --> 00:02:41.000
+Wait while Java installs.
+
+00:02:41.000 --> 00:02:45.000
+Java is ready. Click Close.
+
+00:02:45.000 --> 00:02:49.000
+Back on the Setup page, under Install Fabric, click fabricmc.net.
+
+00:02:49.000 --> 00:02:53.000
+Click Download installer (Universal/.JAR).
+
+00:02:53.000 --> 00:02:57.500
+If the Minecraft Launcher is open, close it first.
+
+00:02:57.500 --> 00:03:02.000
+Open your Downloads folder and double-click fabric-installer.
+
+00:03:02.000 --> 00:03:07.000
+Your Mac will block it the first time. Click Done, not Move to Trash.
+
+00:03:07.000 --> 00:03:12.000
+Open System Settings, then Privacy & Security.
+
+00:03:12.000 --> 00:03:17.500
+Scroll to the bottom and click Open Anyway. Your Mac may ask for your password.
+
+00:03:17.500 --> 00:03:21.000
+Fabric picks the newest Minecraft. Open the Minecraft Version list.
+
+00:03:21.000 --> 00:03:24.500
+Choose 26.3.
+
+00:03:24.500 --> 00:03:28.000
+Leave everything else alone and click Install.
+
+00:03:28.000 --> 00:03:33.000
+Fabric is installed. Click the blue word mods to open your mods folder.
+
+00:03:33.000 --> 00:03:36.500
+This is your mods folder. Leave it open for later.
+
+00:03:36.500 --> 00:03:41.500
+Go back to the Setup page, choose Minecraft 26.3 and download Barbar Companion.
+
+00:03:41.500 --> 00:03:45.000
+Under Get the mods, click Fabric API.
+
+00:03:45.000 --> 00:03:48.500
+Click Download.
+
+00:03:48.500 --> 00:03:51.500
+Open Select game version.
+
+00:03:51.500 --> 00:03:54.500
+Choose 26.3.
+
+00:03:54.500 --> 00:03:58.000
+Click the lower Download button, not “Install with Modrinth App”.
+
+00:03:58.000 --> 00:04:03.000
+In Downloads, click one mod, then hold Cmd and click the other.
+
+00:04:03.000 --> 00:04:07.000
+Drag both into the mods folder you left open.
+
+00:04:07.000 --> 00:04:10.500
+Both files should now be in mods.
+
+00:04:10.500 --> 00:04:15.000
+Open the Minecraft Launcher. Next to Play, it should say fabric-loader-26.3.
+
+00:04:15.000 --> 00:04:18.500
+If it doesn’t, open the list and choose it.
+
+00:04:18.500 --> 00:04:21.000
+Click Play.
+
+00:04:21.000 --> 00:04:26.500
+This notice is normal when you use mods. Tick the box so it won’t show again.
+
+00:04:26.500 --> 00:04:29.500
+Then click Play.
+
+00:04:29.500 --> 00:04:33.500
+The first launch downloads Minecraft, so it can take a few minutes.
+
+00:04:33.500 --> 00:04:39.000
+Barbar Companion adds Voice Chat and Replay Mod for you. Click Close Minecraft to finish.
+
+00:04:39.000 --> 00:04:42.500
+Back in the launcher, click Play again.
+
+00:04:42.500 --> 00:04:46.500
+Wait about 10 seconds while your game is checked.
+
+00:04:46.500 --> 00:04:51.500
+You’re done! Click Barbar to join. Green means the server is online.
